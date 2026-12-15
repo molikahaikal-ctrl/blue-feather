@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="title.booking">Blue Feather — Hair salon in Koenji, Tokyo</title>
+  <meta name="description" content="Blue Feather: an English-speaking hair salon in Koenji, Tokyo, for foreign and Japanese hair.">
+
+  <!-- Google Fonts: Great Vibes (logo), Lato (text), Noto Serif JP (Japanese) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lato:wght@300;400;700&family=Noto+Serif+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Header (same on every page) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Blue Feather</a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n-aria="nav.toggle">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav">
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="menu.html" data-i18n="nav.menu">Menu &amp; prices</a></li>
+          <li><a href="team.html" data-i18n="nav.team">Team</a></li>
+          <li><a href="access.html" data-i18n="nav.access">Access &amp; hours</a></li>
+          <li><a href="booking.html" aria-current="page" data-i18n="nav.booking">Booking</a></li>
+        </ul>
+        <div class="lang-switch" role="group" data-i18n-aria="nav.language">
+          <button type="button" data-lang="fr" lang="fr">FR</button>
+          <button type="button" data-lang="en" lang="en">EN</button>
+          <button type="button" data-lang="ja" lang="ja">日本語</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <span class="kicker" data-i18n="booking.kicker">Booking</span>
+        <h1 data-i18n="booking.title">Book your visit</h1>
+        <p class="section-intro" data-i18n="booking.intro">Choose your services, a date and a time. We will confirm your appointment by email within 24 hours.</p>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <div class="card form-card">
+
+          <!-- novalidate: we check the fields ourselves in booking.js,
+               so the error messages can be translated -->
+          <form id="booking-form" novalidate>
+            <div class="form-grid two-cols">
+              <div class="field">
+                <label for="name"><span data-i18n="booking.name">Name</span> <span class="required-mark">*</span></label>
+                <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error">
+                <p class="field-error" id="name-error" hidden></p>
+              </div>
+
+              <div class="field">
+                <label for="email"><span data-i18n="booking.email">Email</span> <span class="required-mark">*</span></label>
+                <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error">
+                <p class="field-error" id="email-error" hidden></p>
+              </div>
+
+              <div class="field">
+                <label for="phone" data-i18n="booking.phone">Phone</label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel">
+              </div>
+
+              <div class="field">
+                <label for="stylist" data-i18n="booking.stylist">Stylist</label>
+                <select id="stylist" name="stylist">
+                  <option value="" data-i18n="booking.stylistAny">No preference</option>
+                  <option value="yui" data-i18n="team.yuiName">Yui Takahashi</option>
+                  <option value="camille" data-i18n="team.camilleName">Camille Durand</option>
+                  <option value="marcus" data-i18n="team.marcusName">Marcus Bell</option>
+                  <option value="ren" data-i18n="team.renName">Ren Ishikawa</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="date"><span data-i18n="booking.date">Date</span> <span class="required-mark">*</span></label>
+                <input type="date" id="date" name="date" required aria-describedby="date-error">
+                <p class="field-error" id="date-error" hidden></p>
+              </div>
+
+              <div class="field">
+                <label for="time"><span data-i18n="booking.time">Time</span> <span class="required-mark">*</span></label>
+                <!-- The time options (10:00, 10:30, ...) are added by booking.js -->
+                <select id="time" name="time" required aria-describedby="time-error">
+                  <option value="" data-i18n="booking.timeChoose">Choose a time</option>
+                </select>
+                <p class="field-error" id="time-error" hidden></p>
+              </div>
+            </div>
+
+            <!-- ===== Services =====
+                 data-minutes on each checkbox = how long the service takes.
+                 booking.js adds them up. -->
+            <fieldset class="field services-field" aria-describedby="services-error">
+              <legend><span data-i18n="booking.services">Services</span> <span class="required-mark">*</span></legend>
+              <p class="field-hint" data-i18n="booking.servicesHint">Choose one or more services.</p>
+
+              <div class="service-group">
+                <h3 data-i18n="menu.cuts">Cuts</h3>
+                <label class="service-option"><input type="checkbox" name="services" value="cutWomen" data-minutes="60"><span class="service-name" data-i18n="svc.cutWomen">Women's cut</span><span class="duration" data-minutes="60"></span></label>
+                <label class="service-option"><input type="checkbox" name="services" value="cutMen" data-minutes="45"><span class="service-name" data-i18n="svc.cutMen">Men's cut</span><span class="duration" data-minutes="45"></span></label>
+                <label class="service-option"><input type="checkbox" name="services" value="cutCurly" data-minutes="90"><span class="service-name" data-i18n="svc.cutCurly">Curly cut</span><span class="duration" data-minutes="90"></span></label>
+                <label class="service-option"><input type="checkbox" name="services" value="cutKids" data-minutes="30"><span class="service-name" data-i18n="svc.cutKids">Kids' cut (under 12)</span><span class="duration" data-minutes="30"></span></label>
+                <label class="service-option"><input type="checkbox" name="services" value="fringe" data-minutes="15"><span class="service-name" data-i18n="svc.fringe">Fringe trim</span><span class="duration" data-minutes="15"></span></label>
+              </div>
+
+              <div class="service-group">
+                <h3 data-i18n="menu.colors">Colors</h3>
+                <label class="service-option"><input type="checkbox" name="services" value="colorFull" data-minutes="90"><span class="service-name" data-i18n="svc.colorFull">Full color</span><span class="duration" data-minutes="90"></span></label>
+                <label class="service-option"><input type="checkbox" name="services" value="colorRoots" data-minutes="60"><span class="service-name" data-i18n="svc.colorRoots">Root touch-up</span><span class="duration" data-minutes="60"></span></label>
+                <label class="service-option"><input type="checkbox" name="services" value="balayage" data-minutes="150"><span class="service-name" data-i18n="svc.balayage">Balayage / highlights</span><span class="duration" data-minutes="150"></span></label>
+                <label class="service-option"><input type="checkbox" name="services" value="bleach" data-minutes="180"><span class="service-name" data-i18n="svc.bleach">Bleach &amp; toner</span><span class="duration" data-minutes="180"></span></label>
+                <label class="service-option"><input type="checkbox" name="services" value="grayBlend" data-minutes="75"><span class="service-name" data-i18n="svc.grayBlend">Gray blending</span><span class="duration" data-minutes="75"></span></label>
+              </div>
+
+              <div class="service-group">
+                <h3 data-i18n="menu.treatments">Treatments</h3>
+                <label class="service-option"><input type="checkbox" name="services" value="olaplex" data-minutes="30"><span class="service-name" data-i18n="svc.olaplex">Olaplex bond repair</span><span class="duration" data-minutes="30"></span></label>
+                <label class="service-option"><input type="checkbox" name="services" value="aujua" data-minutes="30"><span class="service-name" data-i18n="svc.aujua">Aujua deep treatment</span><span class="duration" data-minutes="30"></span></label>
+                <label class="service-option"><input type="checkbox" name="services" value="headSpa" data-minutes="45"><span class="service-name" data-i18n="svc.headSpa">Head spa</span><span class="duration" data-minutes="45"></span></label>
+                <label class="service-option"><input type="checkbox" name="services" value="straightening" data-minutes="180"><span class="service-name" data-i18n="svc.straightening">Japanese straightening</span><span class="duration" data-minutes="180"></span></label>
+                <label class="service-option"><input type="checkbox" name="services" value="perm" data-minutes="150"><span class="service-name" data-i18n="svc.perm">Digital perm</span><span class="duration" data-minutes="150"></span></label>
+              </div>
+
+              <p class="field-error" id="services-error" hidden></p>
+            </fieldset>
+
+            <!-- The total time message. aria-live: screen readers read it when it changes -->
+            <p class="duration-box" id="duration-box" aria-live="polite"></p>
+
+            <div class="field">
+              <label for="message" data-i18n="booking.message">Message (optional)</label>
+              <textarea id="message" name="message" rows="4" data-i18n-placeholder="booking.messagePlaceholder"></textarea>
+            </div>
+
+            <div class="form-footer">
+              <p class="form-note"><span class="required-mark">*</span> <span data-i18n="booking.requiredNote">Required fields</span></p>
+              <button type="submit" class="btn" data-i18n="booking.submit">Send my request</button>
+            </div>
+          </form>
+
+          <!-- Shown after submit (hidden at first) -->
+          <div id="confirmation" class="confirmation" hidden>
+            <svg class="confirmation-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="32" cy="32" r="28"/>
+              <path d="M20 33l8 8 16-18"/>
+            </svg>
+            <h2 id="confirmation-title" tabindex="-1" data-i18n="booking.confirmTitle">Thank you!</h2>
+            <p id="confirmation-text"></p>
+            <dl class="summary-list" id="summary"></dl>
+            <button type="button" class="btn btn-outline" id="new-booking" data-i18n="booking.newBooking">Make another request</button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer (same on every page) ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo">Blue Feather</a>
+          <p class="footer-tagline" data-i18n="footer.tagline">An English-speaking hair salon for foreign and Japanese hair.</p>
+        </div>
+        <div>
+          <h2 data-i18n="footer.addressTitle">Address</h2>
+          <p data-i18n="access.address">2F, 3-22-8 Koenji-kita, Suginami-ku, Tokyo 166-0002</p>
+          <p><a href="tel:+81312345678">03-1234-5678</a></p>
+        </div>
+        <div>
+          <h2 data-i18n="footer.hoursTitle">Hours</h2>
+          <p data-i18n="footer.hours">10:00–20:00 (weekends until 19:00)</p>
+          <p data-i18n="footer.closed">Closed on Tuesdays</p>
+        </div>
+      </div>
+      <p class="footer-bottom">© 2026 Blue Feather</p>
+    </div>
+  </footer>
+
+  <!-- Scripts: translations first, then the code that uses them -->
+  <script src="js/translations.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/booking.js"></script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="title.access">Blue Feather — Hair salon in Koenji, Tokyo</title>
+  <meta name="description" content="Blue Feather: an English-speaking hair salon in Koenji, Tokyo, for foreign and Japanese hair.">
+
+  <!-- Google Fonts: Great Vibes (logo), Lato (text), Noto Serif JP (Japanese) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lato:wght@300;400;700&family=Noto+Serif+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Header (same on every page) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Blue Feather</a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n-aria="nav.toggle">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav">
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="menu.html" data-i18n="nav.menu">Menu &amp; prices</a></li>
+          <li><a href="team.html" data-i18n="nav.team">Team</a></li>
+          <li><a href="access.html" aria-current="page" data-i18n="nav.access">Access &amp; hours</a></li>
+          <li><a href="booking.html" data-i18n="nav.booking">Booking</a></li>
+        </ul>
+        <div class="lang-switch" role="group" data-i18n-aria="nav.language">
+          <button type="button" data-lang="fr" lang="fr">FR</button>
+          <button type="button" data-lang="en" lang="en">EN</button>
+          <button type="button" data-lang="ja" lang="ja">日本語</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <span class="kicker" data-i18n="access.kicker">Access &amp; hours</span>
+        <h1 data-i18n="access.title">How to find us</h1>
+        <p class="section-intro" data-i18n="access.intro">We are a three-minute walk from JR Koenji Station, in a quiet street just behind the shopping arcade.</p>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container split split-top">
+
+        <!-- Google Maps embed: no API key needed for this simple version -->
+        <div class="map-wrap">
+          <iframe
+            src="https://www.google.com/maps?q=Koenji+Station,+Tokyo&amp;z=16&amp;output=embed"
+            title="Map of Blue Feather near Koenji Station"
+            data-i18n-title="access.mapTitle"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+
+        <div>
+          <div class="info-block">
+            <h2 data-i18n="footer.addressTitle">Address</h2>
+            <p data-i18n="access.address">2F, 3-22-8 Koenji-kita, Suginami-ku, Tokyo 166-0002</p>
+            <p>
+              <span data-i18n="access.phoneLabel">Phone:</span> <a href="tel:+81312345678">03-1234-5678</a><br>
+              <span data-i18n="access.emailLabel">Email:</span> <a href="mailto:hello@bluefeather.example">hello@bluefeather.example</a>
+            </p>
+          </div>
+
+          <div class="info-block">
+            <h2 data-i18n="access.directionsTitle">From the station</h2>
+            <ol class="directions">
+              <li data-i18n="access.step1">Take the JR Chuo or Sobu line to Koenji Station and leave by the North Exit.</li>
+              <li data-i18n="access.step2">Walk straight into the Junjo shopping street.</li>
+              <li data-i18n="access.step3">Turn right at the second corner, after the bakery.</li>
+              <li data-i18n="access.step4">We are on the second floor of the white building with the blue door.</li>
+            </ol>
+          </div>
+
+          <div class="info-block">
+            <h2 data-i18n="access.hoursTitle">Opening hours</h2>
+            <table class="hours-table">
+              <tbody>
+                <tr><th scope="row" data-i18n="day.mon">Monday</th><td>10:00 – 20:00</td></tr>
+                <tr class="closed"><th scope="row" data-i18n="day.tue">Tuesday</th><td data-i18n="access.closed">Closed</td></tr>
+                <tr><th scope="row" data-i18n="day.wed">Wednesday</th><td>10:00 – 20:00</td></tr>
+                <tr><th scope="row" data-i18n="day.thu">Thursday</th><td>10:00 – 20:00</td></tr>
+                <tr><th scope="row" data-i18n="day.fri">Friday</th><td>10:00 – 20:00</td></tr>
+                <tr><th scope="row" data-i18n="day.sat">Saturday</th><td>10:00 – 19:00</td></tr>
+                <tr><th scope="row" data-i18n="day.sun">Sunday &amp; holidays</th><td>10:00 – 19:00</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="info-block">
+            <h2 data-i18n="access.closedTitle">Closed days</h2>
+            <p data-i18n="access.closedText">Every Tuesday, and from December 31 to January 3.</p>
+            <p class="form-note" data-i18n="access.lastBooking">Last booking: 1 hour before closing for cuts, 2 hours before closing for color, perm and straightening.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer (same on every page) ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo">Blue Feather</a>
+          <p class="footer-tagline" data-i18n="footer.tagline">An English-speaking hair salon for foreign and Japanese hair.</p>
+        </div>
+        <div>
+          <h2 data-i18n="footer.addressTitle">Address</h2>
+          <p data-i18n="access.address">2F, 3-22-8 Koenji-kita, Suginami-ku, Tokyo 166-0002</p>
+          <p><a href="tel:+81312345678">03-1234-5678</a></p>
+        </div>
+        <div>
+          <h2 data-i18n="footer.hoursTitle">Hours</h2>
+          <p data-i18n="footer.hours">10:00–20:00 (weekends until 19:00)</p>
+          <p data-i18n="footer.closed">Closed on Tuesdays</p>
+        </div>
+      </div>
+      <p class="footer-bottom">© 2026 Blue Feather</p>
+    </div>
+  </footer>
+
+  <!-- Scripts: translations first, then the code that uses them -->
+  <script src="js/translations.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/nav.js"></script>
+</body>
+</html>

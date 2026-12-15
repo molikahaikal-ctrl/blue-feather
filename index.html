@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="title.home">Blue Feather — Hair salon in Koenji, Tokyo</title>
+  <meta name="description" content="Blue Feather: an English-speaking hair salon in Koenji, Tokyo, for foreign and Japanese hair.">
+
+  <!-- Google Fonts: Great Vibes (logo), Lato (text), Noto Serif JP (Japanese) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lato:wght@300;400;700&family=Noto+Serif+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Header (same on every page) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Blue Feather</a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n-aria="nav.toggle">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav">
+        <ul>
+          <li><a href="index.html" aria-current="page" data-i18n="nav.home">Home</a></li>
+          <li><a href="menu.html" data-i18n="nav.menu">Menu &amp; prices</a></li>
+          <li><a href="team.html" data-i18n="nav.team">Team</a></li>
+          <li><a href="access.html" data-i18n="nav.access">Access &amp; hours</a></li>
+          <li><a href="booking.html" data-i18n="nav.booking">Booking</a></li>
+        </ul>
+        <div class="lang-switch" role="group" data-i18n-aria="nav.language">
+          <button type="button" data-lang="fr" lang="fr">FR</button>
+          <button type="button" data-lang="en" lang="en">EN</button>
+          <button type="button" data-lang="ja" lang="ja">日本語</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="kicker" data-i18n="home.kicker">Hair salon · Koenji, Tokyo</span>
+          <span class="hero-brand">Blue Feather</span>
+          <h1 data-i18n="home.heroTitle">Beautiful hair, whatever its origin.</h1>
+          <p data-i18n="home.heroText">A calm salon in the heart of Koenji, where foreign and Japanese hair are cared for with the same skill. And yes, we speak English.</p>
+          <div class="btn-row">
+            <a href="booking.html" class="btn" data-i18n="common.bookNow">Book an appointment</a>
+            <a href="menu.html" class="btn btn-outline" data-i18n="home.seeMenu">See the menu</a>
+          </div>
+        </div>
+        <img class="hero-img" src="https://picsum.photos/id/42/800/1000" alt="The bright, calm interior of the salon" data-i18n-alt="home.heroAlt" width="800" height="1000">
+      </div>
+    </section>
+
+    <!-- ===== What makes us special ===== -->
+    <section class="section section-soft">
+      <div class="container">
+        <div class="center">
+          <span class="kicker" data-i18n="home.whyKicker">Why Blue Feather</span>
+          <h2 data-i18n="home.whyTitle">What makes us special</h2>
+          <p class="section-intro" data-i18n="home.whyIntro">Living in Tokyo with hair that Japanese salons are not used to? Or simply looking for a stylist who listens? You are in the right place.</p>
+        </div>
+
+        <div class="card-grid mt-lg">
+          <article class="card">
+            <!-- Simple inline icons (SVG), they take the blue color with currentColor -->
+            <svg class="card-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M14 40c-4-8-2-20 6-26s18-4 20 2-6 8-10 14-2 10-6 12-8 2-10-2z"/>
+              <path d="M20 16c2 6 2 14-2 22"/>
+            </svg>
+            <h3 data-i18n="home.why1Title">Every hair type</h3>
+            <p data-i18n="home.why1Text">Fine, thick, straight, wavy, curly or coily: our stylists trained in Tokyo, London and Paris and know how to cut, color and care for foreign and Japanese hair.</p>
+          </article>
+
+          <article class="card">
+            <svg class="card-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <rect x="16" y="14" width="16" height="28" rx="3"/>
+              <path d="M20 14V8h8v6M16 24h16"/>
+            </svg>
+            <h3 data-i18n="home.why2Title">Brands you know</h3>
+            <p data-i18n="home.why2Text">We use international and Japanese professional products, so you can find your usual brand or discover the best of Japan.</p>
+            <ul class="brand-list">
+              <li>Olaplex</li>
+              <li>Redken</li>
+              <li>Wella</li>
+              <li>Milbon</li>
+              <li>Shiseido Professional</li>
+              <li>Aujua</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <svg class="card-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M6 10h24v16H16l-6 6v-6H6z"/>
+              <path d="M30 18h12v16h-4v6l-6-6H20v-8"/>
+            </svg>
+            <h3 data-i18n="home.why3Title">We speak your language</h3>
+            <p data-i18n="home.why3Text">The whole team speaks English, some of us French too. Explain exactly what you want, and leave with the hair you imagined.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="section">
+      <div class="container split">
+        <img src="https://picsum.photos/id/225/900/675" alt="A pot of tea served to a guest" data-i18n-alt="home.aboutAlt" width="900" height="675" loading="lazy">
+        <div>
+          <span class="kicker" data-i18n="home.aboutKicker">Our salon</span>
+          <h2 data-i18n="home.aboutTitle">A quiet place in lively Koenji</h2>
+          <p data-i18n="home.aboutText1">Three minutes from Koenji Station, up a small staircase, you will find a bright room with four chairs, soft music and a cup of tea waiting for you.</p>
+          <p data-i18n="home.aboutText2">We take our time: every visit starts with a real conversation about your hair, your lifestyle and what you want. No rush, no pressure.</p>
+          <a href="team.html" class="btn btn-outline" data-i18n="home.meetTeam">Meet the team</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Call to action ===== -->
+    <section class="section section-soft center">
+      <div class="container">
+        <h2 data-i18n="home.ctaTitle">Ready for a new look?</h2>
+        <p class="section-intro" data-i18n="home.ctaText">Choose your services online and see right away how much time to plan for your visit.</p>
+        <div class="btn-row">
+          <a href="booking.html" class="btn" data-i18n="common.bookNow">Book an appointment</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer (same on every page) ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo">Blue Feather</a>
+          <p class="footer-tagline" data-i18n="footer.tagline">An English-speaking hair salon for foreign and Japanese hair.</p>
+        </div>
+        <div>
+          <h2 data-i18n="footer.addressTitle">Address</h2>
+          <p data-i18n="access.address">2F, 3-22-8 Koenji-kita, Suginami-ku, Tokyo 166-0002</p>
+          <p><a href="tel:+81312345678">03-1234-5678</a></p>
+        </div>
+        <div>
+          <h2 data-i18n="footer.hoursTitle">Hours</h2>
+          <p data-i18n="footer.hours">10:00–20:00 (weekends until 19:00)</p>
+          <p data-i18n="footer.closed">Closed on Tuesdays</p>
+        </div>
+      </div>
+      <p class="footer-bottom">© 2026 Blue Feather</p>
+    </div>
+  </footer>
+
+  <!-- Scripts: translations first, then the code that uses them -->
+  <script src="js/translations.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/nav.js"></script>
+</body>
+</html>

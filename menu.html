@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="title.menu">Blue Feather — Hair salon in Koenji, Tokyo</title>
+  <meta name="description" content="Blue Feather: an English-speaking hair salon in Koenji, Tokyo, for foreign and Japanese hair.">
+
+  <!-- Google Fonts: Great Vibes (logo), Lato (text), Noto Serif JP (Japanese) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lato:wght@300;400;700&family=Noto+Serif+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Header (same on every page) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Blue Feather</a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n-aria="nav.toggle">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav">
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="menu.html" aria-current="page" data-i18n="nav.menu">Menu &amp; prices</a></li>
+          <li><a href="team.html" data-i18n="nav.team">Team</a></li>
+          <li><a href="access.html" data-i18n="nav.access">Access &amp; hours</a></li>
+          <li><a href="booking.html" data-i18n="nav.booking">Booking</a></li>
+        </ul>
+        <div class="lang-switch" role="group" data-i18n-aria="nav.language">
+          <button type="button" data-lang="fr" lang="fr">FR</button>
+          <button type="button" data-lang="en" lang="en">EN</button>
+          <button type="button" data-lang="ja" lang="ja">日本語</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <span class="kicker" data-i18n="menu.kicker">Menu &amp; prices</span>
+        <h1 data-i18n="menu.title">Our services</h1>
+        <p class="section-intro" data-i18n="menu.intro">All prices include tax. Each service starts with a free consultation, and the time shown includes shampoo and blow-dry.</p>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container container-narrow">
+
+        <!-- Each service: name, duration (in minutes, formatted by i18n.js), price, short description -->
+
+        <!-- ===== Cuts ===== -->
+        <div class="menu-section">
+          <h2 data-i18n="menu.cuts">Cuts</h2>
+          <ul class="menu-list">
+            <li class="menu-item">
+              <div class="menu-item-main">
+                <span class="menu-item-name" data-i18n="svc.cutWomen">Women's cut</span>
+                <span class="duration" data-minutes="60"></span>
+              </div>
+              <span class="menu-item-price">¥6,600</span>
+              <p class="menu-item-desc" data-i18n="svc.cutWomenDesc">Consultation, shampoo, cut and blow-dry.</p>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-main">
+                <span class="menu-item-name" data-i18n="svc.cutMen">Men's cut</span>
+                <span class="duration" data-minutes="45"></span>
+              </div>
+              <span class="menu-item-price">¥5,500</span>
+              <p class="menu-item-desc" data-i18n="svc.cutMenDesc">Scissor or clipper cut, fades welcome. Shampoo and styling included.</p>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-main">
+                <span class="menu-item-name" data-i18n="svc.cutCurly">Curly cut</span>
+                <span class="duration" data-minutes="90"></span>
+              </div>
+              <span class="menu-item-price">¥8,800</span>
+              <p class="menu-item-desc" data-i18n="svc.cutCurlyDesc">Dry cut curl by curl, for wavy, curly and coily hair, with a styling lesson.</p>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-main">
+                <span class="menu-item-name" data-i18n="svc.cutKids">Kids' cut (under 12)</span>
+                <span class="duration" data-minutes="30"></span>
+              </div>
+              <span class="menu-item-price">¥3,300</span>
+              <p class="menu-item-desc" data-i18n="svc.cutKidsDesc">A quick and gentle cut for little ones.</p>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-main">
+                <span class="menu-item-name" data-i18n="svc.fringe">Fringe trim</span>
+                <span class="duration" data-minutes="15"></span>
+              </div>
+              <span class="menu-item-price">¥1,100</span>
+              <p class="menu-item-desc" data-i18n="svc.fringeDesc">Free for Blue Feather clients within 4 weeks of a cut.</p>
+            </li>
+          </ul>
+        </div>
+
+        <!-- ===== Colors ===== -->
+        <div class="menu-section">
+          <h2 data-i18n="menu.colors">Colors</h2>
+          <ul class="menu-list">
+            <li class="menu-item">
+              <div class="menu-item-main">
+                <span class="menu-item-name" data-i18n="svc.colorFull">Full color</span>
+                <span class="duration" data-minutes="90"></span>
+              </div>
+              <span class="menu-item-price">¥8,800</span>
+              <p class="menu-item-desc" data-i18n="svc.colorFullDesc">One color from roots to ends, with Wella or Milbon colors.</p>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-main">
+                <span class="menu-item-name" data-i18n="svc.colorRoots">Root touch-up</span>
+                <span class="duration" data-minutes="60"></span>
+              </div>
+              <span class="menu-item-price">¥6,600</span>
+              <p class="menu-item-desc" data-i18n="svc.colorRootsDesc">Regrowth up to 3 cm.</p>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-main">
+                <span class="menu-item-name" data-i18n="svc.balayage">Balayage / highlights</span>
+                <span class="duration" data-minutes="150"></span>
+              </div>
+              <span class="menu-item-price">¥16,500</span>
+              <p class="menu-item-desc" data-i18n="svc.balayageDesc">Hand-painted, natural-looking light. Toner included.</p>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-main">
+                <span class="menu-item-name" data-i18n="svc.bleach">Bleach &amp; toner</span>
+                <span class="duration" data-minutes="180"></span>
+              </div>
+              <span class="menu-item-price">¥19,800</span>
+              <p class="menu-item-desc" data-i18n="svc.bleachDesc">For blonde, ash and pastel shades. Olaplex added to protect your hair.</p>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-main">
+                <span class="menu-item-name" data-i18n="svc.grayBlend">Gray blending</span>
+                <span class="duration" data-minutes="75"></span>
+              </div>
+              <span class="menu-item-price">¥7,700</span>
+              <p class="menu-item-desc" data-i18n="svc.grayBlendDesc">Soft coverage that grows out gently, without a hard line.</p>
+            </li>
+          </ul>
+        </div>
+
+        <!-- ===== Treatments ===== -->
+        <div class="menu-section">
+          <h2 data-i18n="menu.treatments">Treatments</h2>
+          <ul class="menu-list">
+            <li class="menu-item">
+              <div class="menu-item-main">
+                <span class="menu-item-name" data-i18n="svc.olaplex">Olaplex bond repair</span>
+                <span class="duration" data-minutes="30"></span>
+              </div>
+              <span class="menu-item-price">¥4,400</span>
+              <p class="menu-item-desc" data-i18n="svc.olaplexDesc">Repairs hair damaged by bleach, color or heat.</p>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-main">
+                <span class="menu-item-name" data-i18n="svc.aujua">Aujua deep treatment</span>
+                <span class="duration" data-minutes="30"></span>
+              </div>
+              <span class="menu-item-price">¥5,500</span>
+              <p class="menu-item-desc" data-i18n="svc.aujuaDesc">Milbon's premium Japanese care, chosen for your hair type. Silky for weeks.</p>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-main">
+                <span class="menu-item-name" data-i18n="svc.headSpa">Head spa</span>
+                <span class="duration" data-minutes="45"></span>
+              </div>
+              <span class="menu-item-price">¥6,600</span>
+              <p class="menu-item-desc" data-i18n="svc.headSpaDesc">The Japanese scalp massage and cleansing ritual. Deeply relaxing.</p>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-main">
+                <span class="menu-item-name" data-i18n="svc.straightening">Japanese straightening</span>
+                <span class="duration" data-minutes="180"></span>
+              </div>
+              <span class="menu-item-price">¥22,000</span>
+              <p class="menu-item-desc" data-i18n="svc.straighteningDesc">Permanent, smooth and natural straight hair. Cut not included.</p>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-main">
+                <span class="menu-item-name" data-i18n="svc.perm">Digital perm</span>
+                <span class="duration" data-minutes="150"></span>
+              </div>
+              <span class="menu-item-price">¥16,500</span>
+              <p class="menu-item-desc" data-i18n="svc.permDesc">Soft, lasting waves that are easy to style. Cut not included.</p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-note">
+          <ul>
+            <li data-i18n="menu.note1">Long hair (below the shoulders): +¥1,100 for color and treatments.</li>
+            <li data-i18n="menu.note2">Not sure what to choose? Book a cut and we will advise you during the consultation.</li>
+            <li data-i18n="menu.note3">Payment by cash, credit card, Suica/PASMO and PayPay.</li>
+          </ul>
+        </div>
+
+        <div class="center mt-lg">
+          <a href="booking.html" class="btn" data-i18n="common.bookNow">Book an appointment</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer (same on every page) ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo">Blue Feather</a>
+          <p class="footer-tagline" data-i18n="footer.tagline">An English-speaking hair salon for foreign and Japanese hair.</p>
+        </div>
+        <div>
+          <h2 data-i18n="footer.addressTitle">Address</h2>
+          <p data-i18n="access.address">2F, 3-22-8 Koenji-kita, Suginami-ku, Tokyo 166-0002</p>
+          <p><a href="tel:+81312345678">03-1234-5678</a></p>
+        </div>
+        <div>
+          <h2 data-i18n="footer.hoursTitle">Hours</h2>
+          <p data-i18n="footer.hours">10:00–20:00 (weekends until 19:00)</p>
+          <p data-i18n="footer.closed">Closed on Tuesdays</p>
+        </div>
+      </div>
+      <p class="footer-bottom">© 2026 Blue Feather</p>
+    </div>
+  </footer>
+
+  <!-- Scripts: translations first, then the code that uses them -->
+  <script src="js/translations.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/nav.js"></script>
+</body>
+</html>
