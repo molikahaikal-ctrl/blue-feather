@@ -18,7 +18,14 @@
   <!-- ===== Header (same on every page) ===== -->
   <header class="site-header">
     <div class="container header-inner">
-      <a href="index.html" class="logo">Blue Feather</a>
+      <a href="index.html" class="logo">
+        <!-- Small feather icon (drawn in SVG, takes the blue color from the CSS) -->
+        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6.5 17.5C6.5 10.5 12 5 20 4c-.4 3-1.2 5.3-2.4 7l-2.6.2c-1 2.8-4 5.8-8.5 6.3z"/>
+          <path d="M4 20L16.5 7.5"/>
+        </svg>
+        Blue Feather
+      </a>
 
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n-aria="nav.toggle">
         <span class="nav-toggle-bar"></span>
@@ -57,7 +64,8 @@
             <a href="menu.html" class="btn btn-outline" data-i18n="home.seeMenu">See the menu</a>
           </div>
         </div>
-        <img class="hero-img" src="https://picsum.photos/id/42/800/1000" alt="The bright, calm interior of the salon" data-i18n-alt="home.heroAlt" width="800" height="1000">
+        <!-- Photo: Barney Goodman on Unsplash (free, Unsplash License) — https://unsplash.com/photos/_Fy7Kq0w6OI -->
+        <img class="hero-img" src="https://images.unsplash.com/photo-1781450090585-1a511b7066d9?w=800&amp;h=1000&amp;fit=crop&amp;q=80&amp;auto=format" alt="The salon's styling chairs in front of arched mirrors" data-i18n-alt="home.heroAlt" width="800" height="1000">
       </div>
     </section>
 
@@ -113,7 +121,8 @@
     <!-- ===== About ===== -->
     <section class="section">
       <div class="container split">
-        <img src="https://picsum.photos/id/225/900/675" alt="A pot of tea served to a guest" data-i18n-alt="home.aboutAlt" width="900" height="675" loading="lazy">
+        <!-- Photo: Unsplash (free, Unsplash License) — https://unsplash.com/photos/JZxYImAay2Y -->
+        <img src="https://images.unsplash.com/photo-1717160675643-53a7a2ebaa9f?w=900&amp;h=675&amp;fit=crop&amp;q=80&amp;auto=format" alt="The hair-washing area, with a reclining shampoo chair and sink" data-i18n-alt="home.aboutAlt" width="900" height="675" loading="lazy">
         <div>
           <span class="kicker" data-i18n="home.aboutKicker">Our salon</span>
           <h2 data-i18n="home.aboutTitle">A quiet place in lively Koenji</h2>
