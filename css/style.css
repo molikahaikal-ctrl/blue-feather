@@ -6,13 +6,20 @@
 
 /* ---------- 1. Colors & fonts (change them here) ---------- */
 :root {
-  --bg: #FAF7F2;          /* cotton white */
-  --bg-soft: #F2EEE6;     /* a slightly darker cream for sections */
-  --text: #1e2952;        /* dark navy */
-  --text-soft: #4a5275;   /* lighter navy for secondary text */
-  --accent: #4d4dff;      /* Blue Feather blue */
-  --accent-dark: #3a3ae0; /* button hover */
-  --line: #e4ddd1;        /* thin borders */
+  --bg: #FAF7F2;
+  /* cotton white */
+  --bg-soft: #F2EEE6;
+  /* a slightly darker cream for sections */
+  --text: #1e2952;
+  /* dark navy */
+  --text-soft: #4a5275;
+  /* lighter navy for secondary text */
+  --accent: #4d4dff;
+  /* Blue Feather blue */
+  --accent-dark: #3a3ae0;
+  /* button hover */
+  --line: #e4ddd1;
+  /* thin borders */
   --white: #ffffff;
   --error: #b3261e;
 
@@ -278,9 +285,11 @@ p {
 .nav-toggle[aria-expanded="true"] .nav-toggle-bar:nth-child(1) {
   transform: translateY(7px) rotate(45deg);
 }
+
 .nav-toggle[aria-expanded="true"] .nav-toggle-bar:nth-child(2) {
   opacity: 0;
 }
+
 .nav-toggle[aria-expanded="true"] .nav-toggle-bar:nth-child(3) {
   transform: translateY(-7px) rotate(-45deg);
 }
@@ -649,7 +658,6 @@ p {
   display: block;
   font-weight: 700;
   margin-bottom: 0.35rem;
-  padding: 0;
 }
 
 .required-mark {
@@ -717,8 +725,10 @@ fieldset.field {
   flex-wrap: wrap;
   align-items: center;
   gap: 0.1rem 0.4rem;
-  width: fit-content;   /* only as wide as the text */
-  max-width: 100%;      /* but never wider than the screen */
+  width: fit-content;
+  /* only as wide as the text */
+  max-width: 100%;
+  /* but never wider than the screen */
   padding: 0.45rem 1rem;
   margin-bottom: 0.5rem;
   border: 1px solid var(--line);
