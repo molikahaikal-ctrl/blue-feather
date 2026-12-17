@@ -77,7 +77,7 @@ const TRANSLATIONS = {
     "svc.cutMenDesc": "Scissor or clipper cut, fades welcome. Shampoo and styling included.",
     "svc.cutCurly": "Curly cut",
     "svc.cutCurlyDesc": "Dry cut curl by curl, for wavy, curly and coily hair, with a styling lesson.",
-    "svc.cutKids": "Kids' cut (under 12)",
+    "svc.cutKids": "Kids cut",
     "svc.cutKidsDesc": "A quick and gentle cut for little ones.",
     "svc.fringe": "Fringe trim",
     "svc.fringeDesc": "Free for Blue Feather clients within 4 weeks of a cut.",
