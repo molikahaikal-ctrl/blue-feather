@@ -725,7 +725,7 @@ fieldset.field {
   flex-wrap: wrap;
   align-items: center;
   gap: 0.1rem 0.4rem;
-  width: fit-content;
+  width: 15rem;
   /* only as wide as the text */
   max-width: 100%;
   /* but never wider than the screen */
@@ -772,7 +772,7 @@ fieldset.field {
 }
 
 .service-option .duration::before {
-  content: "·";
+
   color: inherit;
 }
 
