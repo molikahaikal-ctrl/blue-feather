@@ -246,6 +246,13 @@ serviceCheckboxes.forEach((box) => {
   });
 });
 
+nameInput, emailInput, dateInput, timeSelect.forEach((field) => {
+  field.addEventListener(input, () => {
+    currentErrors = validate();
+    renderErrors();
+  });
+
+});
 // When the form is sent
 form.addEventListener("submit", (event) => {
   event.preventDefault(); // stop the browser from sending the form / reloading the page
