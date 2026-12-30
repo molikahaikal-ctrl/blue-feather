@@ -845,6 +845,8 @@ fieldset.field {
 
 .summary-list dd {
   margin: 0 0 0.75rem;
+  white-space: pre-line; /* keep the line breaks the visitor typed in their message */
+  overflow-wrap: anywhere; /* very long words or links wrap instead of leaving the box */
 }
 
 .summary-list dd:last-child {
