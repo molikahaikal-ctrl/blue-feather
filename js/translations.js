@@ -191,6 +191,7 @@ const TRANSLATIONS = {
     "booking.confirmTitle": "Thank you!",
     "booking.confirmText": "Thank you, {name}. We have received your request and will confirm it by email at {email} within 24 hours.",
     "booking.summaryDuration": "Estimated time",
+    "booking.summaryMessage": "Your message",
     "booking.newBooking": "Make another request",
   },
 
@@ -368,6 +369,7 @@ const TRANSLATIONS = {
     "booking.confirmTitle": "Merci !",
     "booking.confirmText": "Merci, {name}. Nous avons bien reçu votre demande et nous la confirmerons par e-mail à {email} sous 24 heures.",
     "booking.summaryDuration": "Durée estimée",
+    "booking.summaryMessage": "Votre message",
     "booking.newBooking": "Faire une autre demande",
   },
 
@@ -545,6 +547,7 @@ const TRANSLATIONS = {
     "booking.confirmTitle": "ありがとうございます！",
     "booking.confirmText": "{name}様、ご予約リクエストを受け付けました。24時間以内に{email}宛てにメールで確定のご連絡をいたします。",
     "booking.summaryDuration": "所要時間（目安）",
+    "booking.summaryMessage": "メッセージ",
     "booking.newBooking": "別の予約をする",
   },
 };

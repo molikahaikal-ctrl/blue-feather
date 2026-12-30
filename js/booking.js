@@ -230,6 +230,10 @@ function renderConfirmation() {
   if (b.stylist) {
     addSummaryRow(summary, "booking.stylist", t("team." + b.stylist + "Name"));
   }
+  // Only show the message line if the visitor typed something ("" counts as false)
+  if (b.message) {
+    addSummaryRow(summary, "booking.summaryMessage", b.message);
+  }
 }
 
 /* ---------- 5. Events (what happens when the visitor does something) ---------- */
@@ -277,6 +281,7 @@ form.addEventListener("submit", (event) => {
     stylist: stylistSelect.value,
     services: getSelectedServices().map((box) => box.value),
     minutes: getTotalMinutes(),
+    message: document.getElementById("message").value.trim(), // optional: can be ""
   };
 
   renderConfirmation();
